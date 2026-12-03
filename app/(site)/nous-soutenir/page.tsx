@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { BrochureLink } from "@/components/sections/BrochureLink";
 import { PageIntro } from "@/components/sections/PageIntro";
@@ -61,15 +62,36 @@ export default function SupportPage() {
           ))}
         </div>
 
-        <div className="on-dark mt-12 flex flex-col items-start gap-6 rounded-bento bg-brun p-8 text-creme sm:p-12 md:flex-row md:items-center md:justify-between">
+        <div className="on-dark mt-12 grid items-center gap-10 overflow-hidden rounded-bento bg-brun p-8 text-creme sm:p-12 md:grid-cols-[1.2fr_0.8fr]">
           <div>
             <h2 className="text-title leading-[0.9]">Le dossier KOM&apos;MEL.</h2>
             <p className="mt-5 max-w-2xl text-lead text-creme/75">
-              Toutes les infos sur l&apos;association et nos besoins, à télécharger ou à partager à votre entreprise,
-              votre club ou votre établissement.
+              Toutes les infos sur l&apos;association, notre impact et nos besoins, à télécharger ou à partager à
+              votre entreprise, votre club ou votre établissement.
             </p>
+            <div className="mt-8">
+              <BrochureLink className="btn btn-moutarde" />
+            </div>
           </div>
-          <BrochureLink className="btn btn-moutarde shrink-0" />
+          <Image
+            src="/images/equipe-brochures.jpg"
+            alt="Trois membres de KOM'MEL, dont deux en kimono, présentent la brochure de l'association dans un dojo"
+            width={900}
+            height={1200}
+            sizes="(min-width: 768px) 35vw, 100vw"
+            className="mx-auto w-full max-w-[340px] rotate-2 rounded-card border-2 border-creme object-cover"
+          />
+        </div>
+
+        <div className="mt-12 rounded-card border-2 border-brun bg-blanc p-8 shadow-dure-lg">
+          <p className="font-display text-sm font-extrabold uppercase tracking-widest text-corail">
+            Ils nous accompagnent
+          </p>
+          <p className="mt-3 text-subtitle">Kitt Accomplishment Group</p>
+          <p className="mt-2 text-brun/75">
+            Leur soutien nous permet de développer nos actions et d&apos;aller plus loin. Et si le prochain, c&apos;était
+            vous ?
+          </p>
         </div>
       </section>
     </>
