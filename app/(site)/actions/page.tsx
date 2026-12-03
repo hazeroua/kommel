@@ -9,12 +9,8 @@ const actions = [
 ];
 
 /*
- * « Ce qui nous anime » : une phrase par membre de l'équipe.
- * Ajouter les témoignages au fur et à mesure qu'ils sont récoltés.
+ * « Ce qui nous anime » : témoignages des membres du bureau.
  */
-const LOREM =
-  "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.";
-
 const engagements = [
   {
     name: "Melkia",
@@ -23,11 +19,34 @@ const engagements = [
       "Ado, j’étais souvent la seule fille à m’entraîner au dojo. Celles qui venaient n’assumaient pas toujours leur combativité, vue comme un « truc de garçon ». Je veux montrer que féminité et sport de combat ne sont pas antinomiques, et que ces jeunes se sentent à leur place, peu importe la voie qu’elles choisiront.",
     bg: "bg-moutarde",
   },
-  // TODO : remplacer les textes provisoires par les témoignages récoltés
-  { name: "Exaucée", role: "Communication", quote: LOREM, bg: "bg-pervenche" },
-  { name: "Sandra", role: "Trésorière", quote: LOREM, bg: "bg-corail" },
-  { name: "Océane", role: "Secrétaire", quote: LOREM, bg: "bg-blanc" },
-  { name: "Pauline", role: "Événements", quote: LOREM, bg: "bg-vert-sauge" },
+  {
+    name: "Pauline",
+    role: "Événements",
+    quote:
+      "Lorsque Melkia a lancé KOM’MEL, j’ai directement été admirative et intéressée par l’idée derrière le projet. L’association me touche de par ses convictions et ses ambitions. Rejoindre la team KOM’MEL a été une véritable opportunité pour moi et j’espère que nous réussirons à faire vivre tous nos projets.",
+    bg: "bg-vert-sauge",
+  },
+  {
+    name: "Exaucée",
+    role: "Communication",
+    quote:
+      "J’ai rejoint l’asso parce qu’elle est en adéquation avec mes valeurs. Le sport comme voie d’émancipation, c’est le mantra qui m’a accompagnée en tant que sportive. J’espère que l’on arrivera à atteindre nos objectifs et à faire prospérer l’asso le plus longtemps possible.",
+    bg: "bg-pervenche",
+  },
+  {
+    name: "Sandra",
+    role: "Trésorière",
+    quote:
+      "J’ai rapidement adhéré à KOM’MEL pour ses valeurs et les actions mises en place. Je suis fière de faire partie de cette association.",
+    bg: "bg-corail",
+  },
+  {
+    name: "Océane",
+    role: "Secrétaire",
+    quote:
+      "J’ai été séduite par son projet et sa détermination à mettre des choses en place pour changer la condition des jeunes filles ; je me suis reconnue dans son discours et l’aider dans son projet était, pour moi, une évidence.",
+    bg: "bg-blanc",
+  },
 ];
 
 const photos = [

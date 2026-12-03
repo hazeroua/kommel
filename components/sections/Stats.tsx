@@ -37,10 +37,11 @@ function CountUp({ target, started }: { target: number; started: boolean }) {
 }
 
 const defaultStats: StatItem[] = [
-  { prefix: "", value: 200, suffix: "+", label: "jeunes sensibilisés", color: "corail" },
-  { prefix: "", value: 15, suffix: "", label: "interventions réalisées", color: "pervenche" },
-  { prefix: "", value: 3, suffix: "", label: "établissements partenaires", color: "moutarde" },
-  { prefix: "", value: 1, suffix: "", label: "championne au cœur du projet", color: "rose" },
+  // Chiffres de la brochure KOM'MEL (remplacés par ceux de l'admin s'il y en a)
+  { prefix: "+", value: 120, suffix: "", label: "jeunes accompagnés chaque année", color: "corail" },
+  { prefix: "+", value: 80, suffix: "%", label: "des jeunes développent leur confiance en eux", color: "pervenche" },
+  { prefix: "+", value: 15, suffix: "", label: "actions en milieu scolaire et associatif", color: "moutarde" },
+  { prefix: "", value: 3, suffix: "", label: "types d’interventions", color: "rose" },
 ];
 
 type StatsProps = { stats?: StatItem[] };

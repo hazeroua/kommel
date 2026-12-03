@@ -12,10 +12,11 @@ const colorMap: Record<Testimonial["color"], { bg: string; border: string; dot: 
   "vert-sauge": { bg: "bg-vert-sauge/15", border: "border-vert-sauge", dot: "bg-vert-sauge" },
 };
 
+// Témoignages de la brochure KOM'MEL (remplacés par ceux de l'admin s'il y en a)
 const defaultTestimonials: Testimonial[] = [
-  { quote: "Melkia a su captiver nos élèves dès les premiers instants. Son discours sur la confiance en soi a résonné bien au-delà de la salle de judo.", author: "Directrice d'un collège REP+ de Seine-Saint-Denis", color: "corail" },
-  { quote: "Les enfants ont adoré ! Ils ont découvert le judo et les valeurs du sport de haut niveau de manière très accessible et inspirante.", author: "Animatrice centre de loisirs, Paris 19ème", color: "pervenche" },
-  { quote: "Une intervention qui a marqué toute notre équipe. Melkia parle vrai et ça se ressent.", author: "Entraîneur, Judo Club de Montreuil", color: "moutarde" },
+  { quote: "Grâce à l’association, j’ai pris confiance en moi et j’ose beaucoup plus aujourd’hui.", author: "Emma", color: "corail" },
+  { quote: "On voit une vraie évolution dans ses comportements. Le sport lui a fait énormément de bien.", author: "Parent d’un participant", color: "pervenche" },
+  { quote: "Avant, je n’osais pas trop participer. Aujourd’hui, je me sens plus à l’aise.", author: "Lucas", color: "moutarde" },
 ];
 
 type TestimonialsProps = { testimonials?: Testimonial[] };
